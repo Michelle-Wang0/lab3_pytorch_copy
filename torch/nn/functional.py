@@ -288,7 +288,7 @@ Note:
     {cudnn_reproducibility_note}
 """.format(**reproducibility_notes, **tf32_notes)
     + r"""
-
+# Comment
 Args:
     input: input tensor of shape :math:`(\text{minibatch} , \text{in\_channels} , iT , iH , iW)`
     weight: filters of shape :math:`(\text{in\_channels} , \frac{\text{out\_channels}}{\text{groups}} , kT , kH , kW)`
