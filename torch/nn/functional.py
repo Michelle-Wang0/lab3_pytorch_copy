@@ -328,7 +328,7 @@ Args:
 """,
 )
 # Adding a conflicting comment, LMAO
-
+# Retained main version code
 # Pooling
 avg_pool1d = _add_docstr(
     torch.avg_pool1d,
