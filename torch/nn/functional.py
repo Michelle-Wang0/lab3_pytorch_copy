@@ -25,7 +25,7 @@ from torch.overrides import (
     has_torch_function_variadic,
 )
 
-
+# main branch - merge conflict comment
 if TYPE_CHECKING:
     from torch.types import _dtype as DType
 else:
