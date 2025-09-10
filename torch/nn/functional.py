@@ -327,7 +327,7 @@ Args:
     pad: number of timesteps to pad. Default: 0
 """,
 )
-
+# Adding a conflicting comment, LMAO
 
 # Pooling
 avg_pool1d = _add_docstr(
