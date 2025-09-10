@@ -271,7 +271,7 @@ Examples::
     >>> F.conv_transpose2d(inputs, weights, padding=1)
 """,
 )  # noqa: E501
-
+print("DEBUG: I wrote this to revert")
 conv_transpose3d = _add_docstr(
     torch.conv_transpose3d,
     r"""
@@ -289,6 +289,8 @@ Note:
 """.format(**reproducibility_notes, **tf32_notes)
     + r"""
 # Comment
+
+
 Args:
     input: input tensor of shape :math:`(\text{minibatch} , \text{in\_channels} , iT , iH , iW)`
     weight: filters of shape :math:`(\text{in\_channels} , \frac{\text{out\_channels}}{\text{groups}} , kT , kH , kW)`
