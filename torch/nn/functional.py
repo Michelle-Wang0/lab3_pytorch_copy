@@ -37,7 +37,10 @@ try:
 except ModuleNotFoundError:
     np = None
 
-random stuffffffff
+
+def check_list():
+    return "this is a test function"
+>>>>>>> merge-conflict
 
 conv1d = _add_docstr(
     torch.conv1d,
