@@ -7,5 +7,5 @@ The repository was used to demonstrate basic git and github concepts to students
 Clone: makes a local copy
 Fork: makes a server side copy, used when you don't have access to the original repo
 
-Revert: creates new commit that undoes the changes, safer
-Reset: moves branch pointer to an older commit
+Revert: creates new commit that undoes the changes, safer `git revert <hash>`
+Reset: moves branch pointer to an older commit `git reset --hard <hash>`
