@@ -9,5 +9,3 @@ Fork: makes a server side copy, used when you don't have access to the original 
 
 Revert: creates new commit that undoes the changes, safer `git revert <hash>`
 Reset: moves branch pointer to an older commit `git reset --hard <hash>`
-
-Checkout new branch: `gat checkout -b <branch-name>`
