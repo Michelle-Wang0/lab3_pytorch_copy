@@ -25,7 +25,7 @@ from torch.overrides import (
     has_torch_function_variadic,
 )
 
-# main branch - merge conflict comment
+# Merge conflict change 
 if TYPE_CHECKING:
     from torch.types import _dtype as DType
 else:
@@ -477,17 +477,33 @@ def fractional_max_pool2d_with_indices(
             return_indices=return_indices,
             _random_samples=_random_samples,
         )
-    if output_size is None and output_ratio is None:
-        raise ValueError(
-            "fractional_max_pool2d requires specifying either an output_size or an output_ratio"
-        )
+    # if output_size is None and output_ratio is None:
+    #     raise ValueError(
+    #         "fractional_max_pool2d requires specifying either an output_size or an output_ratio"
+    #     )
+    # if output_size is None:
+    #     assert output_ratio is not None
+    #     if len(output_ratio) > 2:
+    #         raise ValueError(
+    #             "fractional_max_pool2d requires output_ratio to either be a single Int or tuple of Ints."
+    #         )
+    #     _output_ratio = _pair(output_ratio)
+    #     output_size = [
+    #         int(input.size(-2) * _output_ratio[0]),
+    #         int(input.size(-1) * _output_ratio[1]),
+    #     ]
+
     if output_size is None:
-        assert output_ratio is not None
+        # Ensure output_ratio is provided when output_size is not specified
+        assert output_ratio is not None, "output_ratio must be specified if output_size is None"
+        
         if len(output_ratio) > 2:
             raise ValueError(
-                "fractional_max_pool2d requires output_ratio to either be a single Int or tuple of Ints."
+                "fractional_max_pool2d requires output_ratio to be either a single int or a tuple of two ints."
             )
+        
         _output_ratio = _pair(output_ratio)
+        # Compute output_size from input size and output_ratio
         output_size = [
             int(input.size(-2) * _output_ratio[0]),
             int(input.size(-1) * _output_ratio[1]),
