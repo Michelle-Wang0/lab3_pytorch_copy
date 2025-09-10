@@ -40,7 +40,7 @@ except ModuleNotFoundError:
 
 def check_list():
     return "this is a test function"
->>>>>>> merge-conflict
+
 
 conv1d = _add_docstr(
     torch.conv1d,
@@ -50,7 +50,7 @@ conv1d(input, weight, bias=None, stride=1, padding=0, dilation=1, groups=1) -> T
 Applies a 1D convolution over an input signal composed of several input
 planes.
 
-{tf32_note}
+THis is the second change to this FILE. 
 
 See :class:`~torch.nn.Conv1d` for details and output shape.
 
