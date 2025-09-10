@@ -5,3 +5,6 @@ The repository was used to demonstrate basic git and github concepts to students
 
 ## Merge Conflict Resolution
 This repository demonstrates how to handle merge conflicts in Git workflows.
+
+## Contributing
+Follow standard Git workflow practices when contributing to this repository.
