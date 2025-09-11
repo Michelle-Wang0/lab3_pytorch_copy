@@ -6,3 +6,4 @@ The repository was used to demonstrate basic git and github concepts to students
 message 2 for main
 message for merge-conflict
 one last change
+made for pull request exercise
