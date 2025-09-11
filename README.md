@@ -9,4 +9,4 @@ Completed by Aravinda Boovaraghavan (Machine Learning in Production, CMU). Intro
 This additional for amend part of the excerise 1
 
 ## Exercise 2: Pull Request
-This is part of the second excerise, Developed by Aravinda Boovaraghavan.BAD DEBUG LINE
+This is part of the second excerise, Developed by Aravinda Boovaraghavan.
