@@ -6,3 +6,5 @@ The repository was used to demonstrate basic git and github concepts to students
 lab3 final change
 
 small additional change
+
+a small, reviewable change
