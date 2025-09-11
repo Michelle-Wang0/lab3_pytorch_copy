@@ -1,4 +1,5 @@
 # Android
+# this is a random fix to readme
 
 ## Demo applications and tutorials
 
@@ -61,7 +62,7 @@ The current nightly(snapshots) version is the value of `VERSION_NAME` in `gradle
 
 ## Building PyTorch Android from Source
 
-In some cases you might want to use a local build of pytorch android, for example you may build custom libtorch binary with another set of operators or to make local changes.
+In some cases you might want to use a local build of pytorch android, for example you may build custom libtorch binary with another set of operators or to make local changes. 
 
 For this you can use `./scripts/build_pytorch_android.sh` script.
 ```bash
@@ -70,10 +71,13 @@ cd pytorch
 git submodule update --init --recursive
 bash ./scripts/build_pytorch_android.sh
 ```
-
+# workflow introduce
 The workflow contains several steps:
 
-1\. Build libtorch for android for all 4 android abis (armeabi-v7a, arm64-v8a, x86, x86_64)
+
+1\. First, you'll compile the libtorch library for the following Android ABIs: armeabi-v7a, arm64-v8a, x86, and x86_64. This ensures your library is compatible with a wide range of Android devices.
+
+
 
 2\. Create symbolic links to the results of those builds:
 `android/pytorch_android/src/main/jniLibs/${abi}` to the directory with output libraries
