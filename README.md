@@ -7,4 +7,5 @@ The repository was used to demonstrate basic git and github concepts to students
 The exact details of the assignment can be found here - [https://github.com/mlip-cmu/f2024/blob/main/labs/lab03.md](https://github.com/mlip-cmu/f2024/blob/main/labs/lab03.md)
 
 Luci leaves a mark here.
-"Merge completed successfully!"
+"Merge completed successfully!
+"Hajimi"
