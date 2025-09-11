@@ -7,3 +7,6 @@ The repository was used to demonstrate basic git and github concepts to students
 Completed by Aravinda Boovaraghavan.
 Completed by Aravinda Boovaraghavan (Machine Learning in Production, CMU). Introduced and resolved a merge conflict, then amended the merge commit to include the resolution.
 This additional for amend part of the excerise 1
+
+## Exercise 2: Pull Request
+This is part of the second excerise, Developed by Aravinda Boovaraghavan.
