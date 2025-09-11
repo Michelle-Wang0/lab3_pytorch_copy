@@ -288,7 +288,7 @@ Note:
     {cudnn_reproducibility_note}
 """.format(**reproducibility_notes, **tf32_notes)
     + r"""
-
+# Comment
 Args:
     input: input tensor of shape :math:`(\text{minibatch} , \text{in\_channels} , iT , iH , iW)`
     weight: filters of shape :math:`(\text{in\_channels} , \frac{\text{out\_channels}}{\text{groups}} , kT , kH , kW)`
@@ -327,8 +327,8 @@ Args:
     pad: number of timesteps to pad. Default: 0
 """,
 )
-
-
+# Adding a conflicting comment, LMAO
+# Retained main version code
 # Pooling
 avg_pool1d = _add_docstr(
     torch.avg_pool1d,
