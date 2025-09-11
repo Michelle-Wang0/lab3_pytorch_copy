@@ -1,4 +1,5 @@
 """Functional interface."""
+"""New line"""
 
 import importlib
 import math
