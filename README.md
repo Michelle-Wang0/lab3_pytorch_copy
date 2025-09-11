@@ -6,3 +6,5 @@ The repository was used to demonstrate basic git and github concepts to students
 Fixed conflict
 This is the conflicting change in main branch.
 This is my conflicting change in new branch.
+
+This is a line for pull request.
