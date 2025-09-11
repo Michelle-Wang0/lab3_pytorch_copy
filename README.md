@@ -10,4 +10,3 @@ Line owned by branch: merge-conflict
 Post-merge tiny fix
 
 Pull request
-debug print
