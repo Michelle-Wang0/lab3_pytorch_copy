@@ -1,5 +1,4 @@
-# TODO: Add more unit tests for functional APIs
-
+# TODO: Improve error messages and add more unit tests for functional APIs
 """Functional interface."""
 
 import importlib
@@ -6499,3 +6498,5 @@ def multi_head_attention_forward(
             # squeeze the output if input was unbatched
             attn_output = attn_output.squeeze(1)
         return attn_output, None
+
+# NOTE: Conflict resolved and commit amended
