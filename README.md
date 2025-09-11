@@ -9,3 +9,23 @@ Changed ReadMe.md
 Amending changes.
 
 Step 2: pull request
+
+commands:
+
+git remote set-url origin https://github.com/shenghuh/lab3_pytorch_copy.git
+
+git remote add upstream https://github.com/Michelle-Wang0/lab3_pytorch_copy.git
+
+Check: 
+git remote -v
+
+output: 
+$ git remote -v
+origin  https://github.com/shenghuh/lab3_pytorch_copy.git (fetch)
+origin  https://github.com/shenghuh/lab3_pytorch_copy.git (push)
+upstream        https://github.com/Michelle-Wang0/lab3_pytorch_copy.git (fetch)
+upstream        https://github.com/Michelle-Wang0/lab3_pytorch_copy.git (push)
+
+push changes:
+git push -u origin pull-request
+
