@@ -1,5 +1,5 @@
 ## Summary
-This is a conflicting trial change line from main branch.
+This is the resolved version after conflict.
 
 This is a copy of https://github.com/pytorch/pytorch
 
