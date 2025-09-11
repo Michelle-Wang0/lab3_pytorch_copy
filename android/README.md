@@ -70,10 +70,12 @@ cd pytorch
 git submodule update --init --recursive
 bash ./scripts/build_pytorch_android.sh
 ```
-
+# workflow introduce
 The workflow contains several steps:
 
+
 1\. First, you'll compile the libtorch library for the following Android ABIs: armeabi-v7a, arm64-v8a, x86, and x86_64. This ensures your library is compatible with a wide range of Android devices.
+
 
 
 2\. Create symbolic links to the results of those builds:
