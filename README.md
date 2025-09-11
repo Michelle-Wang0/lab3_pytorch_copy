@@ -7,3 +7,5 @@ This is a conflict in main
 Changed ReadMe.md
 
 Amending changes.
+
+Step 2: pull request
