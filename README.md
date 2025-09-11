@@ -8,3 +8,5 @@ Pytorch is an open-source, flexible and powerful deep learning framework.
 >>>>>>> merge-conflict
 
 This repo is for educational purposes.
+
+Lab 3 PR exercise.
