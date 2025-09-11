@@ -1,6 +1,5 @@
 Lab 3 note: resolved; keeping version B with tweak
 Lab 3 pull request
-typoooo line
 This is a copy of https://github.com/pytorch/pytorch
 
 
