@@ -6,3 +6,4 @@ The repository was used to demonstrate basic git and github concepts to students
 "Line from main branch"
 "Line from merge-conflict branch"
 "A quick patch I need to amend..."
+- Small PR tweak from Tanner Balluff
