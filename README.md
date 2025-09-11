@@ -6,3 +6,6 @@ The repository was used to demonstrate basic git and github concepts to students
 This is the version from merge-conflict branch.
 
 Small follow-up change after resolving conflict.
+
+This line was added for Exercise 2 (pull request demo).
+
