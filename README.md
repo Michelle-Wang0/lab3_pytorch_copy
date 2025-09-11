@@ -7,3 +7,4 @@ Conflict demo: line from feature branch. (kept)
 Post-merge tweak: fixed wording.
 
 PR demo: minor doc update.
+typooo line for revert demo.
