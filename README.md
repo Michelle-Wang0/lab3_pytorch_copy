@@ -5,3 +5,5 @@ The repository was used to demonstrate basic git and github concepts to students
 Sample line for "main" branch.
 Added sample line for "merge-conflict" branch.
 Completed merge.
+
+Sample line for pull request.
