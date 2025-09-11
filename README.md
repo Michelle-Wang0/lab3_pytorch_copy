@@ -1,5 +1,5 @@
 ## Summary
-This is the resolved version after conflict.
+Small update trial for pull request demo.
 
 This is a copy of https://github.com/pytorch/pytorch
 
