@@ -7,7 +7,7 @@ import inspect
 import itertools
 import math
 import operator
-import warningsssssssssss
+import warnings
 from enum import Enum
 from typing import Any, Callable, Optional, Union
 
