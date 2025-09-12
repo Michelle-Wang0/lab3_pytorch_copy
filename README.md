@@ -7,3 +7,5 @@ The repository was used to demonstrate basic git and github concepts to students
 OHHHH let's create some conflict on main, and still, why this repo is so huge tho?
 
 Problem solved! 
+
+OHHH This repo is huge
