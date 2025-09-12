@@ -5,3 +5,5 @@ The repository was used to demonstrate basic git and github concepts to students
 
 I hope there is no conflict in this line!
 There was, but we resolved it yay!
+
+PR newline
