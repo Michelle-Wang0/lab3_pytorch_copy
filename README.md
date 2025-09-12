@@ -6,5 +6,3 @@ The repository was used to demonstrate basic git and github concepts to students
 
 
 My name is Jayant Sharma
-
-This is an intentional mistake. 
