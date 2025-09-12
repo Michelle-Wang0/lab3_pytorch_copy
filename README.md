@@ -5,4 +5,5 @@ The repository was used to demonstrate basic git and github concepts to students
 
 
 # This is test comment
+# This is a helpful addition
 
