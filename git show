@@ -1,0 +1,100 @@
+*   [33m9f204efb59[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge branch 'merge-conflict' into main Resolved merge conflict in README.md
+[31m|[m[32m\[m  
+[31m|[m * [33mf7a3d26a27[m[33m ([m[1;32mmerge-conflict[m[33m)[m Add line in README from merge-conflict branch
+* [32m|[m [33m81a14cde22[m Add conflicting line in README from main branch
+[32m|[m[32m/[m  
+[32m|[m * [33m01797cf919[m[33m ([m[1;31morigin/dependabot/pip/dot-ci/docker/ci_commit_pins/main/transformers-4.56.1[m[33m)[m [Dependabot] Update(deps): Bump transformers
+[32m|[m[32m/[m  
+* [33m4b5ffcd811[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Simplify README with summary and remove details
+* [33m32911ff541[m [xla hash update] update the pinned xla hash (#162372)
+* [33m5b90e85112[m [AsyncTP] Fixes AsyncMM (#162040)
+* [33m31d5c67539[m [inductor][triton] support static cuda launcher after triton # 7866 (#162309)
+* [33mfb0afa853e[m [inductor][triton] more JITCallable._hash_lock support (#162244)
+* [33m1e0656f063[m Revert "Always build USE_DISTRIBUTED. (#160449)"
+* [33m29e09a6545[m Revert "Make distributed modules importable even when backend not built (#159889)"
+* [33mc9ac8c25ef[m [audio hash update] update the pinned audio hash (#162315)
+* [33m103f725afa[m [associative_scan] Autograd separated (#139939)
+* [33m5babb4d5c0[m Add BundledAOTAutogradSerializableCallable (#162170)
+* [33meb9073a6b7[m [easy] [precompile] Convert CompileArtifacts to callable (#162169)
+* [33mec2e3687c7[m  [while_loop][autograd] support autograd_key of while_loop (#160483)
+* [33mff2de5d522[m Revert "[2/N]Port several test files under test/distributed to Intel GPU (#159473)"
+* [33m8235c4f65d[m Revert "[ROCm] Enabling several UTs (#161715)"
+* [33me246a85b76[m Revert "[1/N] Port 5 _composable/fsdp distributed test cases to Intel GPU (#159118)"
+* [33mdf59c21768[m Revert "[BE] Cleanup stale comments/copy from `gemm`  (#162001)"
+* [33m093ab5f477[m Revert "[inductor] add kernel template choice (ktc) (#161347)"
+* [33m4348db0b92[m Revert "[inductor][ez] V.choices.get_mm_configs returns list of ChoiceCallers (#161348)"
+* [33m9ad5e8edb1[m Improve typing of ONNX decorators with ParamSpec (#162332)
+* [33m7a83cf430e[m Revert " [while_loop][autograd] support autograd_key of while_loop (#160483)"
+* [33mada43ed39c[m Revert "[inductor] pdl inductor option (disabled by default) (#160928)"
+* [33m93fb23d6fa[m Build vLLM nightly wheels (#162000)
+* [33m104f2680e0[m Revert "Add return-max-scores to flex-attention (#161667)"
+* [33meac3d6f04c[m Revert "[inductor] fuse for scalar shared data (#162311)"
+* [33mfea20775ad[m [vllm hash update] update the pinned vllm hash (#162314)
+* [33m2a45837e98[m [inductor] fuse for scalar shared data (#162311)
+* [33mb919560c4a[m [nativert] AOTI lowering and packaging as NativeRT delegate (#162285)
+* [33me3068cdb44[m [dynamo] Use relaxed CLOSURE_MATCH guard then ID_MATCH (#162247)
+* [33m5211f1f908[m [export] Move example inputs in move_to_device_pass (#162301)
+* [33m2b8a83901c[m  [while_loop][autograd] support autograd_key of while_loop (#160483)
+* [33m48e3be3ab6[m [while_loop][autograd] add hop while_loop_stack_output (#160467)
+* [33m5927a70934[m NLLLoss: validate target is 0D when input is 1D (#161412)
+* [33m1a588ace46[m [inductor] rename deps during refreshing (#162303)
+* [33m541aa23de5[m [inductor] fix TemplateBuffer.extract_read_writes (#162221)
+* [33m047603d35b[m New export implementation with flat inp/out (#162167)
+* [33mae0edc133e[m [3/N] Enable 6 fsdp test on Intel GPU (#161601)
+* [33mb6d0a9ea90[m MXFP8 grouped GEMM support for torch._scaled_grouped_mm + submodule bump (#162209)
+* [33m5985e28912[m [CUDA 13][cuDNN][Windows] Roll back cuDNN upgrade from 9.13 to 9.12 on Windows (#162322)
+* [33m9aedb3cd87[m [AOTI-FX] Support registering custom FX backends (#162317)
+* [33m0ff8eabf13[m Revert "[dynamo] Graph break on on user-defined class in compiled region (#161670)"
+* [33m28f4ab0737[m Add -Wno-ctad-maybe-unsupported compiler flag (#162223)
+* [33mc98ddaca6d[m Fixed comment to match logic in distributed_c10d.py (#162158)
+* [33mbc505977fb[m torch.zeros bound checks for symint (#161976)
+* [33maac1a50a19[m Add api info for torch._C._nn.pyi (#162148)
+* [33m20b47acef8[m [fx] fix qualified name for methods of torch.Tensor (#162224)
+* [33mda4db4b33d[m Fix `DeviceMesh._flatten` docstring example (#162277)
+* [33ma3e5466002[m Revert "Resize to 0 if not going to be used (#161730)"
+* [33mc0983e6cc0[m [Graph Partition] interface for custom cg wrapper (#162207)
+* [33mb2b4add0e7[m Docs on export joint with descriptors (#159006)
+* [33m20629b1619[m Add contiguous subgraph transformation threshold (#162192)
+* [33mc3ceca2995[m codebase structure documentation to include torchgen  (#162261)
+* [33m145a3a7bda[m [CUDA 13][cuDNN] Bump CUDA 13 to cuDNN 9.13.0 (#162268)
+* [33m291cd11f2d[m [inductor] estimate peak memory in codegen only when buffer reuse (#162300)
+* [33m7f4ff79210[m remove deprecated vllm test (#162306)
+* [33m0f45aaf441[m Disable autocast when running joint graph passes (#162304)
+* [33m4f72d932fe[m re-land triton runtime implementation" (#162217)
+* [33m1463714833[m [dynamo] Graph break on on user-defined class in compiled region (#161670)
+* [33m081cab0454[m Resize to 0 if not going to be used (#161730)
+* [33m486b20b73c[m Add return-max-scores to flex-attention (#161667)
+* [33m4d4abec80f[m allow user to pass in custom partitioner function (#157580)
+* [33m9c03d6be87[m [CD][BE] Delete Python-3.9 case (#162265)
+* [33m8d50355d97[m [CD][EZ] Update libtorch python version to 3.10 (#162297)
+* [33me0a62b266c[m [aot-precompile] default-filter global guards (#162090)
+* [33m01ab325cc2[m [DCP][Quantization] Fix the issue when scale vector is in a different SafeTensors file (#162214)
+* [33m79fcd5247a[m symbolic cpp channels_last_contiguous (#160402)
+* [33m70d36e047d[m Making batching rule for F.embedding DTensor-aware (#162117)
+* [33ma00cdc1e41[m [CD][BE] Get rid of SETUPTOOLS and PYYAML extra pins (#162266)
+* [33mc10195e723[m [C10d][Gloo] Enable complex datatype support in ProcessGroupGloo (#156633)
+* [33m771f369448[m [Inductor] Improve RoPE (#161420)
+* [33m92a43025e0[m [cutlass backend] Add FP8 tests for multiple linears (#160782)
+* [33m2fa0520a64[m [BE][pytree] cleanup parameterized pytree tests (#160842)
+* [33m01edcd4df8[m Make distributed modules importable even when backend not built (#159889)
+* [33mde893e96c7[m Always build USE_DISTRIBUTED. (#160449)
+* [33m6087ef41e5[m [BE] Cleanup stale comments/copy from `gemm`  (#162001)
+* [33ma3c7f77e50[m [EZ][CD] Update MacOS deployment platform to 11.0 (#162264)
+* [33m3771380f83[m [ONNX] Hide draft export under a flag (#162225)
+* [33madae7f66aa[m Revert "Always build USE_DISTRIBUTED. (#160449)"
+* [33m70f865ac9b[m Revert "Make distributed modules importable even when backend not built (#159889)"
+* [33m88d94d17e8[m Add torch.Tensor._make_dtensor to accelerate DTensor.__new__ further (#161590)
+* [33mc321111499[m [inductor][ez] V.choices.get_mm_configs returns list of ChoiceCallers (#161348)
+* [33m9a8d454c46[m [inductor] add kernel template choice (ktc) (#161347)
+* [33me02e9edb55[m [inductor] V.choice.get_mm_configs takes a stack of templates (#161346)
+* [33md63ad53a99[m [inductor][ez] return choicecallers directly (#161345)
+* [33m031d79cb51[m [inductor] move max-autotune logic inside V.choices.get_mm_configs (#161344)
+* [33ma301dc3b60[m [inductor][ez] pass template rather than template.uid (#161343)
+* [33maf590cb729[m [inductor][aten] treat like a template in GEMMs (#161342)
+* [33m4902c76c65[m [inductor][ez] add template/externchoice uid (#161341)
+* [33m9602590b15[m [inductor] move scaled_mm input nodes logic (#161340)
+* [33m2ef665ae19[m [inductor][contigous mm] mild refactor (#162075)
+* [33mb18bb6796f[m Add const to stable amax (#162082)
+* [33md711f27845[m Revert "[ROCm] [CK] Composable Kernel integration for inductor backend (#158747)"
+* [33m261a84a176[m [CD][BE] Remove unnecessary checks for XCode version (#162263)
+*

@@ -9,3 +9,5 @@ This is a change from the merge-conflict branch.
 This is a resolved version of both changes.
 
 Conflict resolved successfully!
+
+Exercise 2 trial
