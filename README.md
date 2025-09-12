@@ -6,3 +6,4 @@ The repository was used to demonstrate basic git and github concepts to students
 Here is the current description with a feature that is seperate from merge-conflict.
 
 ## Here is a new version!
+typo oopsy
