@@ -10,4 +10,4 @@ This is a resolved version of both changes.
 
 Conflict resolved successfully!
 
-Exercise 2 trial
+Exercise 2 trial. I have succeeded
