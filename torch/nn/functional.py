@@ -4456,7 +4456,8 @@ def upsample(  # noqa: F811
         "Use `nn.functional.interpolate` instead.",
         stacklevel=2,
     )
-    return interpolate(input, size, scale_factor, mode, align_corners)
+
+    return interpolate(input, size, scale_factor, mode='bilinear', align_corners=True)
 
 
 if upsample.__doc__:
