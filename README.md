@@ -1,4 +1,5 @@
-# lab3_pytorch_copy - Edited on main branch by nasir1003
-This is a copy of https://github.com/pytorch/pytorch
+# lab3_pytorch_copy - Resolved by nasir1003
 
-The repository was used to demonstrate basic git and github concepts to students taking the course Machine Learning in Production at CMU. Please see the course website for instructions on this lab 3.
+This README was edited on both branches.
+Final resolution: combined message and conflict resolved.
+Note: conflict resolved and commit amended by nasir1003.
