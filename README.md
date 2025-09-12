@@ -9,5 +9,3 @@ OHHHH let's create some conflict on main, and still, why this repo is so huge th
 Problem solved! 
 
 OHHH This repo is huge
-
-AWWW a very bad comment need this gone. 
