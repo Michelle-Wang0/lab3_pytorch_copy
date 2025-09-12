@@ -25,6 +25,7 @@ from torch.overrides import (
     has_torch_function_variadic,
 )
 
+print(f"\nNotes: merge conflict was resolved in README title.\n")
 
 if TYPE_CHECKING:
     from torch.types import _dtype as DType
