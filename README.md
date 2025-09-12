@@ -5,3 +5,5 @@ The repository was used to demonstrate basic git and github concepts to students
 
 Make a *conflicting* change to the README.md file to test the pull request functionality.
 Additional change
+
+A small, reviewable change
