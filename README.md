@@ -5,3 +5,5 @@ The repository was used to demonstrate basic git and github concepts to students
 
 # Merge conflict fixed
 The lab3 is essential for students to work on collaborative and their final team project.
+
+Adding some new branch details here
