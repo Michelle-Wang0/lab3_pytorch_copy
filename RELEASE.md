@@ -1,5 +1,6 @@
 # Releasing PyTorch
-This is a different description I added to cause merge conflict
+This is a short description added for demo of the machine learning in production course
+
 <!-- toc -->
 
   - [Release Compatibility Matrix](#release-compatibility-matrix)
