@@ -9,4 +9,3 @@ This line is from the merge-conflict branch.
 
 Conflict resolved
 Small PR change for demonstration.
-DEBUG: bad line for revert demo
