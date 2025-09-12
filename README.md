@@ -6,4 +6,3 @@ The repository demonstrates basic Git and GitHub concepts to students in the Mac
 
 Small update for PR demo.
 
-DEBUG: revert-demo line
