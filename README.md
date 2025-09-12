@@ -9,3 +9,4 @@ Note: This line is from the main branch.
 Changes to demonstrate merge conflict. 
 >>>>>>> merge-conflict
 Post-merge note.
+Small PR demo change.
