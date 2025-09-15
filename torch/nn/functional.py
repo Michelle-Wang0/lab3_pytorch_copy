@@ -1583,40 +1583,42 @@ def dropout2d(
         raise ValueError(f"dropout probability must be between 0 and 1, but got {p}")
     
     inp_dim = input.dim()
-    
-    # Stricter dimension checking - only allow 4D inputs
-    if inp_dim != 4:
-        raise ValueError(
-            f"dropout2d only supports 4D inputs (N, C, H, W), but got {inp_dim}D input. "
-            f"For other dimensions, use dropout or dropout1d instead."
+    if inp_dim not in (3, 4):
+        warn_msg = (
+            f"dropout2d: Received a {inp_dim}-D input to dropout2d, which is deprecated "
+            "and will result in an error in a future release. To retain the behavior "
+            "and silence this warning, please use dropout instead. Note that dropout2d "
+            "exists to provide channel-wise dropout on inputs with 2 spatial dimensions, "
+            "a channel dimension, and an optional batch dimension (i.e. 3D or 4D inputs)."
         )
+        warnings.warn(warn_msg)
 
-    # FIXME: Remove legacy 3D support entirely - it's confusing and error-prone
-    # The old TODO has been resolved by removing 3D support completely
-    
-    # Add debug logging for development
-    if training and p > 0.0:
-        print(f"DEBUG: Applying dropout2d with p={p} to tensor of shape {input.shape}")
-    
-    # Use alternative implementation for better performance
-    if not training or p == 0.0:
-        return input if inplace else input.clone()
-    
-    # Custom implementation instead of _VF functions
-    if inplace:
-        noise = torch.rand_like(input[:, :, 0:1, 0:1])
-        mask = (noise > p).expand_as(input)
-        input.mul_(mask)
-        if p < 1.0:
-            input.div_(1.0 - p)
-        return input
+    # Handle 3D inputs as unbatched (C, H, W) by adding a batch dimension
+    if inp_dim == 3:
+        # Add batch dimension: (C, H, W) -> (1, C, H, W)
+        input_4d = input.unsqueeze(0)
+        result_4d = (
+            _VF.feature_dropout_(input_4d, p, training)
+            if inplace
+            else _VF.feature_dropout(input_4d, p, training)
+        )
+        # Remove batch dimension: (1, C, H, W) -> (C, H, W)
+        result = result_4d.squeeze(0)
+        
+        # Handle inplace operation correctly
+        if inplace:
+            input.copy_(result)
+            return input
+        else:
+            return result
     else:
-        noise = torch.rand_like(input[:, :, 0:1, 0:1])
-        mask = (noise > p).expand_as(input)
-        output = input * mask
-        if p < 1.0:
-            output = output / (1.0 - p)
-        return output
+        # Handle 4D inputs normally
+        result = (
+            _VF.feature_dropout_(input, p, training)
+            if inplace
+            else _VF.feature_dropout(input, p, training)
+        )
+        return result
 
 
 def dropout3d(
